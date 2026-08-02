@@ -1,18 +1,20 @@
 # Laboratorio de eficiencia
 
 ## Cómo ejecutar
-
+Requisitos 
+Tener instalado Python 3. 
 Abra una terminal en la carpeta del proyecto y ejecute:
 
 ```bash
 python main.py
 ```
-
-En Linux también puede usar:
+Si su sistema utiliza Python 3 como comando principal, puede ejecutar: 
 
 ```bash
 python3 main.py
 ```
+En Linux también se puede usar
+
 
 ## Algoritmos comparados
 
