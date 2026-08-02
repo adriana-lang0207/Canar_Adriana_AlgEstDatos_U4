@@ -1,17 +1,19 @@
 def ordenamiento_insercion(datos):
     # Ordenamiento por inserción: O(n^2) tiempo y O(1) espacio adicional.
+    # Se recorre la lista desde el segundo elemento.
     for i in range(1, len(datos)):
         valor_actual = datos[i]
         j = i - 1
-        while j >= 0 and datos[j] > valor_actual:
+        while j >= 0 and datos[j] > valor_actual: # Mientras existan elementos mayores, se desplazan una posición.
             datos[j + 1] = datos[j]
             j -= 1
-        datos[j + 1] = valor_actual
+        datos[j + 1] = valor_actual# Inserta el elemento en la posición correcta.
     return datos
 
 
 def merge_sort(datos):
     # Merge Sort: O(n log n) tiempo y O(n) espacio adicional.
+    # Si la lista tiene un solo elemento ya está ordenada.
     if len(datos) <= 1:
         return datos.copy()
 
@@ -48,7 +50,7 @@ def busqueda_binaria(datos_ordenados, objetivo):
     izquierda = 0
     derecha = len(datos_ordenados) - 1
 
-    while izquierda <= derecha:
+    while izquierda <= derecha: # Mientras exista un intervalo de búsqueda válido.
         medio = (izquierda + derecha) // 2
 
         if datos_ordenados[medio] == objetivo:
